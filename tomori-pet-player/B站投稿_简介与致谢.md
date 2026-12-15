@@ -143,7 +143,7 @@ TogetsuDo · Wanlau · uhdpaper.com
 以及所有原曲的作者与版权方
 
 本作为非官方同人二创，非商业用途；素材版权归原作者所有，如侵删
-代码开源（MIT）：github.com/Sukiyakiou/[仓库名]
+代码开源（MIT）：github.com/Sukiyakiou/Interesting-ideas/tree/main/tomori-pet-player
 ```
 
 ---
