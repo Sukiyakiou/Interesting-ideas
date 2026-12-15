@@ -1,0 +1,12 @@
+{
+  "title": "琵琶行（高松灯）",
+  "artist": "高松灯（AI翻唱）",
+  "duration": 326.12,
+  "audio": "song.m4a",
+  "lrc": "song.lrc",
+  "env": "env.json",
+  "source": "https://www.bilibili.com/video/BV1ugjm6fEQN/",
+  "added": 1797251807.4927573,
+  "builtin_voice": "tomori",
+  "ready_made": true
+}

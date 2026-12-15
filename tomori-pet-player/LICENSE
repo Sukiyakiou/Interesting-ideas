@@ -1,0 +1,42 @@
+MIT License
+
+Copyright (c) 2026 Sukiyakiou
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---------------------------------------------------------------------------
+NOTE / 说明:
+This MIT license applies to the source code and original documentation of
+this project only. It does NOT cover third-party assets included in this
+repository or referenced by it, including but not limited to:
+  - character animation frames / avatars derived from Bilibili video
+    BV1Mjgg6BEei (UP: 夏日枯竭中) and the BanG Dream! / MyGO!!!!! IP;
+  - ready-made AI cover audio and lyrics (rights belong to the respective
+    cover creators, original artists, lyricists and copyright holders);
+  - RVC voice models (TogetsuDo/tomori-rvc, Wanlau/RVC_BanGDream);
+  - wallpaper artwork from uhdpaper.com and frames from 时崎狂徒's 《祈雨》
+    (BV1K41xzSEXZ);
+  - system fonts used to render wallpaper text (STKAITI, STXINGKA, Microsoft
+    YaHei, DengXian, SIMYOU, Georgia, Segoe UI Symbol);
+  - and other third-party works listed in CREDITS.md.
+
+Those assets remain the property of their respective authors and rights
+holders and are included only for non-commercial fan/educational display.
+See CREDITS.md for full attribution, and contact the maintainer if you are a
+rights holder and want any material removed.

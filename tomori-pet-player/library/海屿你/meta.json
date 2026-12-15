@@ -1,0 +1,12 @@
+{
+  "title": "海屿你（高松灯）",
+  "artist": "高松灯（AI翻唱）",
+  "duration": 227.21,
+  "audio": "song.m4a",
+  "lrc": "song.lrc",
+  "env": "env.json",
+  "source": "https://www.bilibili.com/video/BV1PyRjBfEQW/",
+  "added": 1797251803.0901825,
+  "builtin_voice": "tomori",
+  "ready_made": true
+}

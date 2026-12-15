@@ -1,0 +1,14 @@
+{
+  "title": "晴天（高松灯）",
+  "artist": "高松灯（AI翻唱）",
+  "duration": 284.87,
+  "audio": "song.m4a",
+  "lrc": "song.lrc",
+  "env": "env.json",
+  "source": "https://www.bilibili.com/video/BV1ykC9BvERQ/",
+  "added": 1797251794.1659276,
+  "builtin_voice": "tomori",
+  "ready_made": true,
+  "original_artist": "周杰伦",
+  "lrc_offset": 0.6
+}

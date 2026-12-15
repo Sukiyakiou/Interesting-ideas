@@ -1,0 +1,37 @@
+{
+  "base": "base.png",
+  "mouth": [
+    {
+      "file": "mouth_1.png",
+      "open": 0.14
+    },
+    {
+      "file": "mouth_2.png",
+      "open": 0.28
+    },
+    {
+      "file": "mouth_3.png",
+      "open": 0.45
+    },
+    {
+      "file": "mouth_4.png",
+      "open": 0.62
+    },
+    {
+      "file": "mouth_5.png",
+      "open": 0.82
+    },
+    {
+      "file": "mouth_6.png",
+      "open": 1.0
+    }
+  ],
+  "blink": {
+    "half": "blink_half.png",
+    "closed": "blink_closed.png"
+  },
+  "canvas": [
+    272,
+    640
+  ]
+}

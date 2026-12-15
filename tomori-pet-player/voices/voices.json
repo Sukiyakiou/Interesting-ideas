@@ -1,0 +1,41 @@
+{
+  "voices": [
+    {
+      "id": "tomori",
+      "name": "高松灯",
+      "type": "rvc",
+      "model": "tomori2/tomori.pth",
+      "index": "tomori2/tomori.index",
+      "version": "v2",
+      "pitch": 0,
+      "f0method": "rmvpe",
+      "index_rate": 0.55,
+      "rms_mix_rate": 0.25,
+      "protect": 0.33,
+      "separate": true,
+      "note": "TogetsuDo/tomori-rvc（RVC v2 40k 歌声音色模型）"
+    },
+    {
+      "id": "minion",
+      "name": "小黄人",
+      "type": "dsp",
+      "factor": 1.24,
+      "note": "升调 + 共振峰上移（ffmpeg 变声）"
+    },
+    {
+      "id": "tomori_wl",
+      "name": "高松灯（旧版）",
+      "type": "rvc",
+      "model": "tomori/Tomori_v2.pth",
+      "index": "tomori/added_IVF2922_Flat_nprobe_1_Tomori_v2_v2.index",
+      "version": "v2",
+      "pitch": 0,
+      "f0method": "rmvpe",
+      "index_rate": 0.5,
+      "rms_mix_rate": 0.25,
+      "protect": 0.33,
+      "separate": true,
+      "note": "Wanlau/RVC_BanGDream · Tomori_v2（备用）"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Reason（高松灯）",
+  "artist": "高松灯（AI翻唱）",
+  "duration": 290.11,
+  "audio": "song.m4a",
+  "lrc": "song.lrc",
+  "env": "env.json",
+  "source": "https://www.bilibili.com/video/BV1j7yAzeEBT/",
+  "added": 1797251826.5100722,
+  "builtin_voice": "tomori",
+  "ready_made": true
+}

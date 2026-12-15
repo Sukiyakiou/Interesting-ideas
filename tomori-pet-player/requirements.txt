@@ -1,0 +1,3 @@
+PySide6==6.12.1
+# 仅 preview.py（生成演示 GIF）和截图用；桌宠本体不依赖 Pillow
+pillow==13.0.0

@@ -1,0 +1,13 @@
+{
+  "title": "夏天的风（高松灯）",
+  "artist": "高松灯（AI翻唱）",
+  "duration": 217.2,
+  "audio": "song.m4a",
+  "lrc": "song.lrc",
+  "env": "env.json",
+  "source": "https://www.bilibili.com/video/BV1u9HA6JEuS/",
+  "added": 1797246988.8806055,
+  "note": "参考视频 BV1u9HA6JEuS：高松灯音色的《夏天的风》翻唱",
+  "builtin_voice": "tomori",
+  "ready_made": true
+}

@@ -1,0 +1,12 @@
+{
+  "title": "出山（高松灯）",
+  "artist": "高松灯（AI翻唱）",
+  "duration": 298.84,
+  "audio": "song.m4a",
+  "lrc": "song.lrc",
+  "env": "env.json",
+  "source": "https://www.bilibili.com/video/BV1FztG6VEEr/",
+  "added": 1797251815.7345192,
+  "builtin_voice": "tomori",
+  "ready_made": true
+}

@@ -1,0 +1,68 @@
+# ============================================================================
+# 高松灯 · 咕咕嘎嘎桌宠播放器 — .gitignore
+# 目标：不要把 虚拟环境 / RVC 模型权重 / 第三方音频 / 处理中间文件 传上 GitHub。
+# 素材版权归原作者所有（详见 CREDITS.md）；如你已取得授权，可删除对应行。
+# ============================================================================
+
+# --- 1. 环境 / 依赖 / 缓存（必须忽略）---
+.venv/
+.venv-rvc/
+.uvpython/
+.torch_home/
+.voice_tmp/
+.uvcache*/
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+.DS_Store
+Thumbs.db
+
+# --- 2. 本地状态 / 临时文件 ---
+state.json
+petmusic_*/
+tmp*/
+*.tmp
+
+# --- 3. 第三方音频 / 模型权重 / 歌词包络（默认不随仓库分发）---
+# 曲库只保留 meta.json（标题/来源等元数据），音频、歌词、包络、缓存一律忽略
+library/*/*
+!library/*/meta.json
+# RVC 模型权重（体积大 + 模型作者版权，请按 CREDITS.md 自行下载）
+voices/*/*.pth
+voices/*/*.index
+voices/*/*.npy
+# 任何位置的音视频与模型文件
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.wav
+*.flac
+*.onnx
+*.pth
+*.index
+
+# --- 4. 素材处理中间文件 / 原视频 / 4K 背景（体积大 + 第三方版权）---
+.anim_work/
+.wall_work/
+.ocr_tmp/
+*.zip
+*.7z
+
+# --- 5. 开发截图/中间图（README 只用 preview.gif；这些不需要进仓库）---
+shot_*.png
+selftest*.png
+icon_preview.png
+preview_crop.png
+mouth_states.jpg
+loop_strip.jpg
+
+# --- 6. 可选：更保守的素材策略 ---
+# 如果你不想在仓库里分发二创素材（壁纸 / 角色动画帧 / 预览图），取消下面注释即可；
+# 这样仓库只剩代码 + 文档 + 原创手套光标，README 的预览图会失效，可自行替换为截图。
+# wallpapers/
+# assets/tomori/
+# preview.gif
+# preview.png

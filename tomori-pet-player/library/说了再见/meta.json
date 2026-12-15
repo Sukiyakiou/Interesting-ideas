@@ -1,0 +1,13 @@
+{
+  "title": "说了再见（高松灯）",
+  "artist": "高松灯（AI翻唱）",
+  "duration": 273.75,
+  "audio": "song.m4a",
+  "lrc": "song.lrc",
+  "env": "env.json",
+  "source": "https://www.bilibili.com/video/BV1Mjgg6BEei/",
+  "added": 1797251785.4772747,
+  "builtin_voice": "tomori",
+  "ready_made": true,
+  "original_artist": "周杰伦"
+}
